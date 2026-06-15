@@ -1,0 +1,14 @@
+echo # Сборка Docker образа > commands.txt
+echo docker build -t tcp-echo-server . >> commands.txt
+echo. >> commands.txt
+echo # Запуск контейнера >> commands.txt
+echo docker run -d -p 8080:8080 --name echo-container tcp-echo-server >> commands.txt
+echo. >> commands.txt
+echo # Просмотр логов >> commands.txt
+echo docker logs echo-container >> commands.txt
+echo. >> commands.txt
+echo # Остановка контейнера >> commands.txt
+echo docker stop echo-container >> commands.txt
+echo. >> commands.txt
+echo # Удаление контейнера >> commands.txt
+echo docker rm echo-container >> commands.txt
